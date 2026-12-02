@@ -1,0 +1,7 @@
+html, body { margin: 0; padding: 0; background: #2e4a34; }
+body { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; }
+.stage { max-width: 1280px; margin: 0 auto; padding: 12px; }
+canvas { display: block; width: 100%; height: auto; border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, .35); background: #f7efdc; }
+.hint { color: #dcead9; font-size: 14px; text-align: center; margin: 10px 0 0; }
+#errlog { display: none; }
